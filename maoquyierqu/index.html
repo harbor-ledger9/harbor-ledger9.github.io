@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毛区一二区_毛区一二区官方站_毛区一二区社区动态</title>
+<meta name="description" content="毛区一二区官方品牌页，汇集毛区一二区社区动态、生活方式指南、成员故事与活动资讯，呈现真实可信的毛区一二区日常。">
+<meta name="keywords" content="毛区一二区,毛区一二区官方站,毛区一二区社区动态">
+<meta name="author" content="毛区一二区">
+<link rel="canonical" href="https://www.maoqu12.example/">
+<meta property="og:title" content="毛区一二区_毛区一二区官方站_毛区一二区社区动态">
+<meta property="og:description" content="毛区一二区官方品牌页，汇集社区动态、生活方式指南、成员故事与活动资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f6f5c;
+  --primary-dark:#155144;
+  --primary-light:#d9efe8;
+  --accent:#e27a3f;
+  --accent-light:#fbe6d8;
+  --ink:#1c2b28;
+  --ink-soft:#4a5f5a;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --line:#dce8e4;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,111,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.section{padding:clamp(2.4rem,5vw,4.5rem) 0;}
+.section-head{margin-bottom:2rem;max-width:760px;}
+.section-head .kicker{display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-weight:600;
+  background:var(--primary);color:#fff;border:2px solid var(--primary);
+  transition:background .2s,transform .2s,box-shadow .2s;cursor:pointer;font-size:.95rem;
+}
+.btn:hover,.btn:focus{background:var(--primary-dark);border-color:var(--primary-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn.ghost{background:transparent;color:var(--primary-dark);}
+.btn.ghost:hover,.btn.ghost:focus{background:var(--primary-light);color:var(--primary-dark);}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,250,248,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-size:1.3rem;font-weight:800;color:var(--primary-dark);letter-spacing:1px;}
+.logo span{color:var(--accent);}
+nav.main-nav{display:flex;align-items:center;gap:1.4rem;}
+nav.main-nav a{font-size:.95rem;font-weight:500;white-space:nowrap;position:relative;}
+nav.main-nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .2s;}
+nav.main-nav a:hover::after,nav.main-nav a:focus::after{width:100%;}
+.nav-toggle{display:none;background:none;border:2px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.2rem;color:var(--primary-dark);cursor:pointer;}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:flex-start;
+    gap:0;background:var(--card);border-bottom:1px solid var(--line);padding:.5rem 5%;
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:.8rem 0;width:100%;border-bottom:1px solid var(--line);}
+  nav.main-nav a:last-child{border-bottom:none;}
+}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(135deg,#12463a 0%,#1f6f5c 55%,#2b8f76 100%);color:#fff;overflow:hidden;}
+.hero::after{content:"";position:absolute;right:-8%;top:-18%;width:52vw;height:52vw;max-width:620px;max-height:620px;background:radial-gradient(circle,rgba(226,122,63,.32),transparent 68%);border-radius:50%;}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.6rem,6vw,5rem) 0;}
+.hero h1{color:#fff;}
+.hero .lead{color:#d8ede6;font-size:clamp(1rem,1.6vw,1.12rem);max-width:560px;}
+.hero .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.hero .tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.28em .9em;font-size:.82rem;}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.16);}
+.hero-img img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:520px;}
+.hero-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:.8rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats small{color:#cfe8df;font-size:.78rem;}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-img{order:-1;}
+}
+
+/* intro cards */
+.grid{display:grid;gap:1.5rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--primary-light);}
+.card .icon{width:46px;height:46px;border-radius:12px;background:var(--primary-light);color:var(--primary-dark);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.9rem;font-size:1.1rem;}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-soft);margin-bottom:0;font-size:.95rem;}
+
+/* stories */
+.story-list{display:grid;gap:1.6rem;grid-template-columns:repeat(3,1fr);}
+@media (max-width:900px){.story-list{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.story-list{grid-template-columns:1fr;}}
+.story{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;}
+.story:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.story img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.story .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+.story .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px;margin-bottom:.4rem;}
+.story h3{font-size:1.08rem;margin-bottom:.5rem;}
+.story p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+.story .actions{display:flex;align-items:center;gap:.8rem;margin-top:.9rem;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32em .9em;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a34f1e;}
+.fav-btn.faved{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;}
+.filter-bar input{
+  flex:1 1 240px;min-width:200px;padding:.65em 1em;border:1px solid var(--line);
+  border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input:focus{outline:2px solid var(--primary-light);border-color:var(--primary);}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1em;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;display:none;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--primary-light);}
+.timeline .item{position:relative;padding:0 0 1.8rem 1rem;}
+.timeline .item::before{content:"";position:absolute;left:-2.05rem;top:.35rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-light);}
+.timeline .date{font-size:.8rem;font-weight:700;color:var(--primary-dark);letter-spacing:1px;}
+.timeline h3{font-size:1.05rem;margin:.25rem 0 .35rem;}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq{max-width:860px;margin-inline:auto;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .arrow{transition:transform .25s;color:var(--primary);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+
+/* CTA / join */
+.join{background:linear-gradient(120deg,#155144,#1f6f5c);color:#fff;border-radius:var(--radius);padding:clamp(2rem,5vw,3.4rem);display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;}
+.join h2{color:#fff;}
+.join p{color:#d3ece4;margin-bottom:1.2rem;}
+.join .panel{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:1.2rem;font-size:.9rem;color:#e3f2ec;}
+.join .panel strong{color:#fff;display:block;margin-bottom:.3rem;}
+@media (max-width:760px){.join{grid-template-columns:1fr;}}
+
+/* footer */
+footer.site{background:#0f3a30;color:#c6ddd5;padding:3rem 0 1.5rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:1px;}
+.footer-grid a{color:#c6ddd5;font-size:.9rem;display:block;margin-bottom:.45rem;}
+.footer-grid a:hover{color:var(--accent);}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem;display:inline-block;}
+.footer-brand p{font-size:.88rem;line-height:1.7;color:#a9c8bf;}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#8fb1a8;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);
+  background:var(--ink);color:#fff;padding:.65em 1.3em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--primary-dark);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,40,34,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem 1.7rem;
+  box-shadow:0 22px 50px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-top:0;}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal .close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.4rem;
+  color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+.modal .close:hover{color:var(--accent);}
+.field{margin-bottom:1rem;}
+.field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;}
+.field input,.field textarea{
+  width:100%;padding:.6em .8em;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:var(--bg);
+}
+.field input:focus,.field textarea:focus{outline:2px solid var(--primary-light);border-color:var(--primary);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="毛区一二区首页">毛区<span>一二区</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于毛区一二区</a>
+      <a href="#life">生活方式</a>
+      <a href="#stories">成员故事</a>
+      <a href="#news">社区动态</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join" class="btn" style="padding:.5em 1.2em;">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">毛区一二区：把日常过成有温度的社区生活</h1>
+        <p class="lead">毛区一二区是一个以真实联结为核心的社区品牌，专注记录邻里之间的互助日常、生活方式实践与成员成长故事，让每一位来到毛区一二区的人都能找到归属感。</p>
+        <div class="tags" aria-label="毛区一二区关键词">
+          <span>邻里互助</span>
+          <span>生活方式</span>
+          <span>社区共创</span>
+          <span>成员故事</span>
+        </div>
+        <a href="#join" class="btn">成为毛区一二区成员</a>
+        <a href="#stories" class="btn ghost" style="margin-left:.6rem;">阅读成员故事</a>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><small>注册成员</small></div>
+          <div><strong>340 场</strong><small>线下共聚</small></div>
+          <div><strong>4.9 分</strong><small>满意度评价</small></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="毛区一二区成员在社区院子里围坐交流的日常场景" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- About / 品牌介绍 -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2 id="about-title">毛区一二区，从一间小院开始的社区品牌</h2>
+        <p>毛区一二区最初的形态，是几位邻居在院子里交换种子和家常菜的地方。几年过去，这个称呼被保留下来，成为我们共同的名字：毛区一二区不追求宏大叙事，只把每一件小事做扎实。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">邻</div>
+          <h3>邻里优先</h3>
+          <p>毛区一二区所有活动的起点都是"住得近、能见面"。我们把资源优先投给真实可触达的邻里关系，而不是线上的虚拟热闹。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">真</div>
+          <h3>真实表达</h3>
+          <p>成员在毛区一二区分享的内容都来自亲身经历，我们不做包装式宣传，鼓励把失败的尝试也写下来，供后来者参考。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">恒</div>
+          <h3>长期主义</h3>
+          <p>毛区一二区不追逐短期热度，社区的每一块公共空间、每一份活动手册都在持续迭代，力求十年后依然好用。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">共</div>
+          <h3>共同维护</h3>
+          <p>毛区一二区实行轮值制，每个季度由不同成员担任共治小组，负责活动排期与公共事务讨论，人人有话语权。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">简</div>
+          <h3>克制美学</h3>
+          <p>视觉与物料都遵循简洁原则，毛区一二区的设计规范强调低干扰、高可读，让信息本身成为主角。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">续</div>
+          <h3>可持续实践</h3>
+          <p>从旧物交换到厨余堆肥，毛区一二区把可持续理念落到日常动作里，形成了可复制的社区环保流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活方式 -->
+  <section class="section" id="life" style="background:#eef6f2;" aria-labelledby="life-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">LIFESTYLE</span>
+        <h2 id="life-title">在毛区一二区，一天可以这样度过</h2>
+        <p>毛区一二区的生活方式并非刻意设计，而是由成员真实的需求长出来的。以下四件小事，几乎每天都在毛区一二区发生。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>清晨：共享厨房的早餐轮值</h3>
+          <p>每周三清晨，毛区一二区的共享厨房由不同家庭轮流主持早餐。菜单不固定，常常是上一轮留下的食材自由组合。参与者在灶台边交换的，不只是食谱，还有最近的烦心事。毛区一二区相信，一顿热饭是建立信任最省力的方式。</p>
+        </article>
+        <article class="card">
+          <h3>午后：阳台花园的照料时刻</h3>
+          <p>毛区一二区的阳台花园由三十多户共同认养，每户负责一小片。香草、番茄与多肉混种在一起，谁有空谁来浇水。花园角落放着一本手写日志，记录开花时间与虫害经验，已经写满了七本，是毛区一二区最受欢迎的"公共读物"。</p>
+        </article>
+        <article class="card">
+          <h3>傍晚：步道上的慢跑小队</h3>
+          <p>每天傍晚六点半，毛区一二区的慢跑小队在活动中心门口集合，配速分为轻松组与进阶组。领跑者由成员自愿轮换，结束后一起做拉伸。毛区一二区不设成绩榜，只提醒彼此注意补水与节奏。</p>
+        </article>
+        <article class="card">
+          <h3>夜晚：阅览室的静默共处</h3>
+          <p>晚上八点后，毛区一二区的阅览室进入静默时段，不交谈、不外放声音。很多人带着电脑来工作，也有人只是读书。灯光被调到偏暖的低亮度，毛区一二区把这间屋子称作"给大脑留白的房间"。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成员故事 -->
+  <section class="section" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">STORIES</span>
+        <h2 id="stories-title">毛区一二区的成员故事</h2>
+        <p>这些故事由毛区一二区成员本人撰写或口述整理，记录了他们在社区里的真实片段。你可以用标签筛选感兴趣的主题。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="故事标签筛选">
+        <input type="search" id="storySearch" placeholder="搜索故事标题或关键词，如：花园、厨房" aria-label="搜索毛区一二区故事">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="互助">互助</button>
+        <button class="chip" data-tag="花园">花园</button>
+        <button class="chip" data-tag="厨房">厨房</button>
+        <button class="chip" data-tag="成长">成长</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的毛区一二区故事，换个关键词试试。</p>
+
+      <div class="story-list" id="storyList">
+        <article class="story" data-tag="互助 成长" data-title="林知夏 搬家 邻居">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="毛区一二区成员林知夏与邻居一起搬家具的互助场景" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta">互助 · 成长</div>
+            <h3>林知夏：搬家那天，毛区一二区来了七个人</h3>
+            <p>独自搬进毛区一二区的第一个周末，我在群里发了一条求助。原本只想着借个推车，结果来了七位邻居，从下午忙到天黑。那天之后，我成了毛区一二区最积极的志愿者。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>86</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="花园" data-title="陈牧 阳台花园 香草">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="毛区一二区阳台花园里成员陈牧照料香草植物的近景" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta">花园</div>
+            <h3>陈牧：在毛区一二区，我学会了等一株罗勒长大</h3>
+            <p>我以前做什么都求快。认养毛区一二区的一小块花园后，我第一次完整地观察一株罗勒从发芽到开花。等待教会我的耐心，比任何课程都实在。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>124</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="厨房 互助" data-title="苏晚 共享厨房 早餐">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="毛区一二区共享厨房中成员苏晚准备早餐轮值食材" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta">厨房 · 互助</div>
+            <h3>苏晚：周三早餐，治好了我的社交疲惫</h3>
+            <p>工作把我压得不太想说话。但在毛区一二区的共享厨房，你只要低头切菜就会被自然地带入话题。那种不刻意的陪伴感，是我留下来最直接的原因。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>97</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="成长" data-title="周屿 轮值 共治">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="毛区一二区共治小组会议中成员围桌讨论的现场" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta">成长</div>
+            <h3>周屿：第一次主持毛区一二区的轮值会议</h3>
+            <p>轮到我主持共治会议时，我紧张得写了整页提纲。真正开始后才发现，大家更在意的是把事情推进下去。毛区一二区给了我一次练胆量的机会。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>73</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="互助 花园" data-title="何晴 旧物 交换">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=70" alt="毛区一二区旧物交换活动现场摆放的书籍与花盆" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta">互助 · 花园</div>
+            <h3>何晴：旧物交换日，我用一盆薄荷换回三本书</h3>
+            <p>毛区一二区每季度有一场旧物交换。我带去多余的薄荷苗，换回了三本植物图鉴和一只陶盆。物品在这里流通，故事也跟着流通。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>58</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="厨房 成长" data-title="罗一 烘焙 深夜">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=70" alt="毛区一二区成员罗一在夜间烘焙活动中端出刚出炉的面包" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="meta">厨房 · 成长</div>
+            <h3>罗一：深夜烘焙小组，让我把日子过出了节奏</h3>
+            <p>毛区一二区的深夜烘焙小组每周五开炉，从揉面到出炉大约三个小时。那段不看手机的时间，是我一周里最清醒的时刻。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>142</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区动态 -->
+  <section class="section" id="news" style="background:#eef6f2;" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="grid grid-2" style="align-items:start;">
+        <div>
+          <div class="section-head">
+            <span class="kicker">NEWS</span>
+            <h2 id="news-title">毛区一二区近期动态</h2>
+            <p>毛区一二区的活动日历按月更新，以下为近期已确认的安排。</p>
+          </div>
+          <div class="timeline">
+            <div class="item">
+              <div class="date">2026.12.06</div>
+              <h3>冬季阳台花园越冬讲座</h3>
+              <p>由毛区一二区花园小组主持，讲解香草与多肉在低温下的养护要点，现场可领取防冻覆盖布。</p>
+            </div>
+            <div class="item">
+              <div class="date">2026.12.13</div>
+              <h3>共享厨房年度总结餐会</h3>
+              <p>毛区一二区成员共同完成一桌菜品，回顾本年度轮值早餐的菜单记录，并选出下一年度厨房协调人。</p>
+            </div>
+            <div class="item">
+              <div class="date">2026.12.20</div>
+              <h3>旧物交换与修缮工作坊</h3>
+              <p>毛区一二区邀请木工老师现场教学，修复小家具与花架，鼓励自带待修物品参与。</p>
+            </div>
+            <div class="item">
+              <div class="date">2026.12.27</div>
+              <h3>年末慢跑小队联合打卡</h3>
+              <p>毛区一二区两个配速组合并出发，路线经过沿河步道，结束后在活动中心分享热饮。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="section-head">
+            <span class="kicker">REVIEWS</span>
+            <h2>成员怎么看毛区一二区</h2>
+            <p>以下点评来自毛区一二区年度反馈问卷，经本人同意后整理发布。</p>
+          </div>
+          <div class="grid" style="gap:1rem;">
+            <article class="card">
+              <p>"毛区一二区最打动我的是它的克制。活动不密集，但每一次质量都很稳，不会让人觉得被打扰。"</p>
+              <p style="margin:0;font-size:.85rem;color:var(--primary-dark);font-weight:600;">—— 成员 程以安</p>
+            </article>
+            <article class="card">
+              <p>"带孩子参加过几次花园活动，毛区一二区的组织者很有耐心，安全细节也考虑得清楚。"</p>
+              <p style="margin:0;font-size:.85rem;color:var(--primary-dark);font-weight:600;">—— 成员 郑禾</p>
+            </article>
+            <article class="card">
+              <p>"我在毛区一二区认识的朋友，比过去几年加起来还多。这里的社交是自然发生的。"</p>
+              <p style="margin:0;font-size:.85rem;color:var(--primary-dark);font-weight:600;">—— 成员 傅小满</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于毛区一二区的常见问题</h2>
+        <p>如果你第一次了解毛区一二区，这些问题可能正是你想问的。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">毛区一二区是什么性质的社区？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>毛区一二区是一个以邻里关系为基础的兴趣共治社区，既有线上交流，也有固定的线下公共空间。它不隶属于任何商业机构，由成员共同维护日常运营。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">加入毛区一二区需要付费吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>注册与参与公开活动均不收费。部分需要材料成本的工作坊会提前公示费用明细，毛区一二区坚持成本透明原则。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不住在附近可以参加毛区一二区的活动吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。毛区一二区的线下活动对所有人开放，但考虑到通勤成本，我们更鼓励参与就近的社区小组。线上阅览室的资料对注册成员长期开放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何成为毛区一二区的轮值成员？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>完成注册并参与至少三次活动后，可在共治小组处报名。毛区一二区按季度排班，会提供完整的交接手册，第一次轮值也会有老成员陪同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">毛区一二区如何处理活动中的安全问题？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>每场活动都有安全责任人，公共空间配备基础急救包与联络卡。毛区一二区还定期组织安全演练，确保组织者熟悉应急流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / CTA -->
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <h2 id="join-title">加入毛区一二区，从一次见面开始</h2>
+          <p>填写你的基本信息，我们会把你加入最近的毛区一二区小组，并发送本月活动指南。我们不做频繁打扰，只在你需要的时候出现。</p>
+          <button class="btn" id="openJoin" type="button" style="background:var(--accent);border-color:var(--accent);">填写加入意向</button>
+          <button class="btn ghost" id="copyLink" type="button" style="color:#fff;border-color:rgba(255,255,255,.55);margin-left:.6rem;">复制本页链接</button>
+        </div>
+        <div class="panel">
+          <strong>毛区一二区 · 本月开放</strong>
+          花园小组剩余 6 个认养名额<br>
+          共享厨房轮值可报名 12 月档<br>
+          阅览室静默时段无需预约
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">毛区一二区</a>
+        <p>毛区一二区是一个以真实联结为核心的社区品牌，记录邻里日常、生活方式实践与成员成长。我们相信，好的社区是被一件件小事养出来的。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">关于毛区一二区</a>
+        <a href="#life">生活方式</a>
+        <a href="#stories">成员故事</a>
+        <a href="#news">社区动态</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#join">加入意向登记</a>
+        <a href="#faq">常见问答</a>
+        <a href="#news">活动日历</a>
+        <a href="#stories">故事投稿</a>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <a href="mailto:hello@maoqu12.example">hello@maoqu12.example</a>
+        <a href="#join">活动中心地址</a>
+        <a href="#faq">共治小组</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 毛区一二区 · 保留所有权利</span>
+      <span>本页内容为毛区一二区品牌官方展示信息</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <button class="close" id="closeJoin" type="button" aria-label="关闭">×</button>
+    <h3 id="joinModalTitle">加入毛区一二区</h3>
+    <p>填写以下信息，我们会在一周内与你联系，并附上最近的毛区一二区活动安排。</p>
+    <form id="joinForm">
+      <div class="field">
+        <label for="joinName">你的称呼</label>
+        <input id="joinName" name="name" type="text" placeholder="例如：林知夏" required>
+      </div>
+      <div class="field">
+        <label for="joinContact">联系方式</label>
+        <input id="joinContact" name="contact" type="text" placeholder="手机或邮箱" required>
+      </div>
+      <div class="field">
+        <label for="joinNote">想参与的小组（选填）</label>
+        <textarea id="joinNote" name="note" rows="3" placeholder="例如：花园小组、共享厨房轮值"></textarea>
+      </div>
+      <button class="btn" type="submit">提交意向</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"毛区一二区",
+  "alternateName":"毛区一二区社区",
+  "url":"https://www.maoqu12.example/",
+  "description":"毛区一二区是一个以真实联结为核心的社区品牌，记录邻里互助、生活方式实践与成员成长故事。",
+  "foundingDate":"2021",
+  "email":"hello@maoqu12.example",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"社区活动中心",
+    "addressCountry":"CN"
+  },
+  "sameAs":["https://www.maoqu12.example/stories"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '×' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? num + 1 : Math.max(0, num - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入你的毛区一二区收藏' : '已取消收藏');
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('storySearch');
+  var stories = Array.prototype.slice.call(document.querySelectorAll('#storyList .story'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    stories.forEach(function(card){
+      var tags = card.getAttribute('data-tag') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var searchOk = q === '' || title.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 加入弹窗
+  var joinModal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeJoin = document.getElementById('closeJoin');
+  var joinForm = document.getElementById('joinForm');
+
+  function openModal(){
+    joinModal.classList.add('show');
+    document.getElementById('joinName').focus();
+  }
+  function closeModal(){
+    joinModal.classList.remove('show');
+  }
+  openJoin.addEventListener('click', openModal);
+  closeJoin.addEventListener('click', closeModal);
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && joinModal.classList.contains('show')){ closeModal(); }
+  });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    closeModal();
+    joinForm.reset();
+    showToast(name ? '已收到，' + name + '，毛区一二区会尽快联系你' : '已收到你的加入意向');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('毛区一二区本页链接已复制');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
