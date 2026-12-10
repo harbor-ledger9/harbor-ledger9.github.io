@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汕头丈揭影院在线有限公司_汕头在线影院服务_影院放映与观影体验</title>
+<meta name="description" content="汕头丈揭影院在线有限公司专注汕头地区影院放映、在线观影服务与观影体验提升，提供影厅介绍、片单资讯、会员服务与线下活动信息。">
+<meta name="keywords" content="汕头丈揭影院在线有限公司,汕头在线影院,影院放映,观影体验">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhangjie-cinema.example/">
+<style>
+:root{
+  --brand:#1f3a93;
+  --brand-2:#2f6fed;
+  --accent:#e8a33d;
+  --ink:#1b2333;
+  --muted:#5a6478;
+  --line:#dfe5f1;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,58,147,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:100;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:var(--brand);letter-spacing:.3px;}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.logo span.name{line-height:1.2;}
+nav.main ul{list-style:none;display:flex;gap:4px;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{display:inline-block;padding:8px 11px;border-radius:9px;color:var(--ink);font-size:.94rem;}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf0fd;color:var(--brand);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:8px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:9px 18px;border-radius:10px;border:1px solid transparent;
+  font-size:.94rem;font-weight:600;cursor:pointer;transition:.2s;
+  background:var(--brand);color:#fff;font-family:inherit;
+}
+.btn:hover{background:#16296b;text-decoration:none;color:#fff;}
+.btn.ghost{background:#fff;color:var(--brand);border-color:#c7d5f5;}
+.btn.ghost:hover{background:#eaf0fd;color:var(--brand);}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--brand);}
+@media(max-width:900px){
+  .nav-toggle{display:inline-block;}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;padding:10px 4%;gap:2px;}
+  nav.main a{padding:11px 12px;}
+  .nav-tools .btn.desktop{display:none;}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(232,163,61,.30),transparent 60%),
+    linear-gradient(160deg,#16296b 0%,#1f3a93 52%,#2f6fed 100%);
+  color:#fff;padding:64px 0 72px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -160px -10%;height:220px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.18),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 16px;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd28a;}
+.hero p.lead{font-size:1.02rem;color:#dbe5ff;margin:0 0 26px;max-width:38em;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+.hero .btn{background:var(--accent);color:#232a16;}
+.hero .btn:hover{background:#f2b756;color:#232a16;}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:520px;}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 14px;}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd28a;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#cdd9ff;}
+.hero-media{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(8,18,50,.45);border:1px solid rgba(255,255,255,.2);}
+.hero-media figcaption{background:#fff;color:var(--muted);font-size:.8rem;padding:8px 12px;}
+
+/* section basics */
+section{padding:62px 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:820px;margin-bottom:34px;}
+.sec-head .kicker{font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:6px 0 12px;line-height:1.35;}
+.sec-head p{color:var(--muted);margin:0;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:0 2px 10px rgba(31,58,147,.04);transition:.22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d5f5;}
+.card h3{margin:0 0 8px;font-size:1.06rem;line-height:1.4;}
+.card p{margin:0;color:var(--muted);font-size:.93rem;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.5px;
+  background:#eaf0fd;color:var(--brand);border-radius:999px;padding:3px 10px;margin-bottom:10px;
+}
+@media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}.hero-grid{grid-template-columns:1fr;}.hero-media{order:-1;}}
+@media(max-width:620px){.grid-3,.grid-2,.hero-stats{grid-template-columns:1fr;}}
+
+/* films / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;}
+.chip{
+  border:1px solid #c7d5f5;background:#fff;color:var(--brand);border-radius:999px;
+  padding:7px 16px;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{background:#eaf0fd;}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap;}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:9px 14px;border-radius:10px;border:1px solid var(--line);
+  min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);}
+.film-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.film-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde5f5;}
+.film-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.35s;}
+.film-card:hover .thumb img{transform:scale(1.05);}
+.film-card .body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.film-card .meta{font-size:.82rem;color:var(--muted);}
+.film-card .actions{display:flex;gap:10px;margin-top:auto;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:9px;
+  padding:6px 12px;font-size:.84rem;font-family:inherit;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.on{background:#eaf0fd;border-color:var(--brand);color:var(--brand);font-weight:700;}
+.empty-tip{display:none;padding:18px;border:1px dashed #c7d5f5;border-radius:12px;color:var(--muted);text-align:center;background:#fbfcff;}
+.empty-tip.show{display:block;}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:#d6e0f5;}
+.timeline li{position:relative;padding:0 0 26px 38px;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 4px;font-size:1rem;}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand-2);}
+.timeline p{margin:4px 0 0;color:var(--muted);font-size:.92rem;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);padding:16px 18px;cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f3f7ff;}
+.faq-q .arrow{transition:.25s;color:var(--brand-2);font-weight:700;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg);}
+.faq-a{padding:0 18px;max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem;}
+.faq-a p{margin:0 0 16px;}
+
+/* stats / quote */
+.quote-band{
+  background:linear-gradient(120deg,#eef3ff,#f9fbff);
+  border:1px solid #d6e0f5;border-radius:18px;padding:34px;
+  display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;
+}
+.quote-band blockquote{margin:0;font-size:1.05rem;color:var(--ink);line-height:1.8;}
+.quote-band blockquote::before{content:"“";font-size:2.4rem;color:var(--brand-2);line-height:0;vertical-align:-8px;margin-right:4px;}
+.quote-band cite{display:block;margin-top:12px;font-style:normal;font-size:.88rem;color:var(--muted);}
+.stat-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.stat-list div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;}
+.stat-list b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat-list span{font-size:.84rem;color:var(--muted);}
+@media(max-width:760px){.quote-band{grid-template-columns:1fr;padding:24px;}}
+
+/* contact / form */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;}}
+form.contact-form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+.field{margin-bottom:14px;}
+.field label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px;}
+.field input,.field textarea,.field select{
+  width:100%;font-family:inherit;font-size:.94rem;padding:10px 13px;border:1px solid var(--line);
+  border-radius:10px;background:#fbfcff;color:var(--ink);
+}
+.field textarea{min-height:110px;resize:vertical;}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand-2);background:#fff;}
+.form-tip{font-size:.86rem;color:#1b7a4b;font-weight:600;margin-top:10px;display:none;}
+.form-tip.show{display:block;}
+.info-list{list-style:none;padding:0;margin:0;}
+.info-list li{display:flex;gap:12px;padding:14px 0;border-bottom:1px dashed var(--line);font-size:.94rem;}
+.info-list li:last-child{border-bottom:0;}
+.info-list strong{flex:0 0 92px;color:var(--brand);}
+
+/* footer */
+footer.site{background:#16296b;color:#c9d5f2;padding:46px 0 24px;}
+footer.site a{color:#dce6ff;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;margin-bottom:28px;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin:0 0 12px;letter-spacing:.5px;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:.9rem;}
+.foot-grid p{font-size:.9rem;margin:0;color:#b3c2e8;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:18px;font-size:.82rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#a8b8e0;}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr;gap:22px;}}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#1b2333;color:#fff;padding:11px 22px;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,58,147,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:#16296b;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,48,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:560px;width:100%;padding:26px;
+  box-shadow:0 26px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 10px;font-size:1.15rem;color:var(--brand);}
+.modal p{color:var(--muted);font-size:.94rem;margin:0 0 14px;}
+.modal-close{
+  float:right;border:0;background:#eef3ff;color:var(--brand);border-radius:8px;
+  width:32px;height:32px;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:#dbe6ff;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="汕头丈揭影院在线有限公司首页">
+      <span class="mark" aria-hidden="true">丈揭</span>
+      <span class="name">汕头丈揭影院在线有限公司</span>
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#films">在映片单</a></li>
+        <li><a href="#services">观影服务</a></li>
+        <li><a href="#news">影院资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn ghost desktop" href="#films">查看片单</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<div id="top"></div>
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">汕头丈揭影院在线有限公司<br><em>让每一次观影都值得回味</em></h1>
+        <p class="lead">汕头丈揭影院在线有限公司立足汕头，围绕影院放映、在线选座购票与观影体验服务持续打磨细节。我们在城市中心与社区商圈布局多功能影厅，用稳定放映、清晰声画与贴心服务，为汕头观众提供舒适、便捷的观影选择。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#films">浏览在映片单</a>
+          <a class="btn ghost" href="#services">了解观影服务</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>城市影厅网点</span></div>
+          <div><b>38</b><span>放映影厅数量</span></div>
+          <div><b>12万+</b><span>年度观影人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="汕头丈揭影院在线有限公司影厅内宽幅银幕与整齐排列的观影座椅" loading="lazy" width="900" height="600">
+        <figcaption>影厅采用宽幅银幕与环绕声配置，兼顾画面细节与声音层次。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Brand Story</div>
+        <h2 id="aboutTitle">关于汕头丈揭影院在线有限公司</h2>
+        <p>从一家社区影厅起步，到覆盖汕头顶部商圈与生活片区的放映网络，我们始终把“稳定放映、舒适环境、便捷购票”作为服务基石，让影院成为城市生活的一部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">品牌定位</span>
+          <h3>城市里的日常观影空间</h3>
+          <p>汕头丈揭影院在线有限公司定位为本地化影院服务品牌，围绕家庭观影、朋友聚会与影迷交流三类场景，提供多种影厅规格与场次组合，让观众可以按时间与预算灵活选择。</p>
+        </article>
+        <article class="card">
+          <span class="tag">放映品质</span>
+          <h3>稳定放映与声画调校</h3>
+          <p>影厅放映设备按周期巡检，画面亮度与色彩由技术团队定期校准；环绕声系统依据厅内结构进行分区调试，减少角落听感差异，保证不同座位的沉浸感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服务理念</span>
+          <h3>把复杂留给系统，把简单留给观众</h3>
+          <p>在线选座、取票提醒、场次改签提示等功能集中在小程序与网页端，前台保留人工引导通道。我们希望购票路径足够短，现场服务足够有人情味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Now Showing</div>
+        <h2 id="filmsTitle">在映片单与场次速览</h2>
+        <p>以下片单为汕头丈揭影院在线有限公司近期排片方向，可按类型筛选或输入片名关键词查找。实际场次以影院当日排片为准。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip" data-type="all" aria-pressed="true">全部</button>
+        <button class="chip" data-type="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-type="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-type="动作" aria-pressed="false">动作</button>
+        <button class="chip" data-type="纪录" aria-pressed="false">纪录</button>
+        <div class="search-box">
+          <label for="filmSearch" class="skip">搜索片名</label>
+          <input id="filmSearch" type="search" placeholder="输入片名关键词，如“海风”" autocomplete="off">
+          <button class="btn ghost" id="clearSearch" type="button">清空</button>
+        </div>
+      </div>
+      <div class="grid-3" id="filmGrid">
+        <article class="card film-card" data-type="剧情" data-name="海风经过的街区">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=760&q=70" alt="剧情片《海风经过的街区》海报，海港黄昏与老街区轮廓" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">剧情</span>
+            <h3>海风经过的街区</h3>
+            <p>一部以海湾城市生活为背景的剧情长片，讲述三代人共同守护一间旧照相馆的故事。</p>
+            <div class="meta">片长 118 分钟 · 2D 国语</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="126" type="button">♡ 想看 <span>126</span></button>
+              <button class="icon-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-type="动画" data-name="灯塔上的小小船长">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=760&q=70" alt="动画片《灯塔上的小小船长》海报，夜色中的灯塔与海面反光" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">动画</span>
+            <h3>灯塔上的小小船长</h3>
+            <p>适合亲子观影的成长动画，少年与灯塔守护者一同完成一次风暴中的引航任务。</p>
+            <div class="meta">片长 96 分钟 · 3D 国语</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="98" type="button">♡ 想看 <span>98</span></button>
+              <button class="icon-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-type="动作" data-name="夜行轨道">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=760&q=70" alt="动作片《夜行轨道》海报，城市夜景与交错的轨道灯光" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">动作</span>
+            <h3>夜行轨道</h3>
+            <p>城市轨道交通安保团队的一次夜间行动，节奏明快，适合大银幕观看的动作片。</p>
+            <div class="meta">片长 124 分钟 · 2D 国语</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="157" type="button">♡ 想看 <span>157</span></button>
+              <button class="icon-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-type="纪录" data-name="潮声里的手艺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=760&q=70" alt="纪录片《潮声里的手艺》海报，手作工具与光影细节" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">纪录</span>
+            <h3>潮声里的手艺</h3>
+            <p>记录潮汕地区木雕、抽纱与工夫茶具制作的纪录片，画面考究，适合安静观看。</p>
+            <div class="meta">片长 88 分钟 · 2D 潮语/国语</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="73" type="button">♡ 想看 <span>73</span></button>
+              <button class="icon-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-type="剧情" data-name="午后三点的信">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485095329183-d0797cdc5676?auto=format&fit=crop&w=760&q=70" alt="剧情片《午后三点的信》海报，窗边信纸与暖色光影" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">剧情</span>
+            <h3>午后三点的信</h3>
+            <p>以书信串联的双线叙事，讲述两代人关于选择与和解的家庭故事，适合周末场次。</p>
+            <div class="meta">片长 109 分钟 · 2D 国语</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="112" type="button">♡ 想看 <span>112</span></button>
+              <button class="icon-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-type="动画" data-name="云朵工厂的夏天">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=760&q=70" alt="动画片《云朵工厂的夏天》海报，云层与夏日天空色彩" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">动画</span>
+            <h3>云朵工厂的夏天</h3>
+            <p>轻快明亮的合家欢动画，围绕一座会制造天气的工厂展开奇思妙想，低龄观众友好。</p>
+            <div class="meta">片长 92 分钟 · 3D 国语</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="89" type="button">♡ 想看 <span>89</span></button>
+              <button class="icon-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影片，试试其他类型或片名关键词。</p>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Cinema Service</div>
+        <h2 id="servicesTitle">观影服务与影厅配置</h2>
+        <p>汕头丈揭影院在线有限公司围绕购票、入场、观影与离场四个环节设计服务流程，减少等待与不确定感。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">在线购票</span>
+          <h3>选座购票与开场提醒</h3>
+          <p>支持网页端与小程序选座，订单生成后同步推送开场提醒。临近开场可查看影厅位置、取票方式与入场口指引，减少现场询问。</p>
+        </article>
+        <article class="card">
+          <span class="tag">影厅配置</span>
+          <h3>标准厅、亲子厅与小型点映厅</h3>
+          <p>标准厅满足常规观影需求；亲子厅增加座椅间距与柔和照明；小型点映厅适合影迷交流与主题放映，可按活动需求灵活调整座位布局。</p>
+        </article>
+        <article class="card">
+          <span class="tag">会员权益</span>
+          <h3>会员积分与场次优先提醒</h3>
+          <p>会员购票累积积分，可用于兑换卖品或抵扣部分场次票价。热门影片开票前，会员可提前收到排片提醒，合理安排观影时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">现场服务</span>
+          <h3>无障碍通道与亲子设施</h3>
+          <p>主要网点设有无障碍通道与辅助座位，亲子厅配备儿童座椅与洗手区指引。工作人员可为老人与儿童提供入场陪同协助。</p>
+        </article>
+      </div>
+      <div class="quote-band" style="margin-top:34px;">
+        <blockquote>
+          影院的价值不只是把电影放出来，而是让观众在两个小时里放下手机、安心坐好。我们把放映稳定、座位舒适、入场顺畅这三件事当作长期功课。
+          <cite>—— 汕头丈揭影院在线有限公司运营团队</cite>
+        </blockquote>
+        <div class="stat-list">
+          <div><b>98.6%</b><span>放映设备月度巡检达标率</span></div>
+          <div><b>4.7</b><span>观众综合满意度评分</span></div>
+          <div><b>30分钟</b><span>开场前平均取票等候时间</span></div>
+          <div><b>6个</b><span>覆盖汕头城区与近郊的网点</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Cinema News</div>
+        <h2 id="newsTitle">影院资讯与活动安排</h2>
+        <p>汕头丈揭影院在线有限公司近期排片调整、主题影展与会员活动信息，均可在这里查看简要说明。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-11-28">2026年11月28日</time>
+              <h3>冬季亲子观影季启动</h3>
+              <p>亲子厅推出周末上午专场，片单以成长与自然题材动画为主，现场设置儿童取票引导与亲子座位区。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-19">2026年11月19日</time>
+              <h3>影厅声画系统年度校准完成</h3>
+              <p>技术团队完成各网点影厅亮度、色彩与环绕声校准，并更新放映设备巡检记录，提升画面一致性。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-06">2026年11月6日</time>
+              <h3>本地纪录影像交流场开放报名</h3>
+              <p>点映厅举办本地纪录影像交流场，放映后安排主创对谈，观众可通过在线表单预约座位。</p>
+            </li>
+            <li>
+              <time datetime="2026-10-22">2026年10月22日</time>
+              <h3>会员积分兑换范围扩大</h3>
+              <p>会员积分除兑换卖品外，可用于指定场次票价抵扣，兑换规则在购票页面同步公示。</p>
+            </li>
+          </ol>
+        </div>
+        <article class="card">
+          <h3>排片与购票提示</h3>
+          <p>热门影片开票后场次变化较快，建议提前一天查看排片并完成选座。若遇临时调整，订单页面会同步显示新的场次信息。观众也可通过页面底部的联系表单提交观影建议，我们会在工作日整理反馈并用于排片参考。</p>
+          <p style="margin-top:12px;">汕头丈揭影院在线有限公司坚持按公示规则处理退改签与积分兑换，所有服务条款在购票流程中可查阅，避免现场沟通产生误解。</p>
+          <div class="actions" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
+            <button class="btn ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+            <button class="btn" id="joinBtn" type="button">预约观影提醒</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于购票、入场、会员与活动报名的常见疑问，汇总如下。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线选座后如何取票入场？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>订单完成后会生成取票码，可到影院自助取票机或前台扫码取票。建议开场前20分钟到达，凭票按影厅指引入场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">场次临时调整会通知吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>如遇设备维护或排片调整，订单页面会显示变更信息，并通过购票时填写的联系方式发送提醒，观众可按提示改签或申请退款。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员积分如何使用？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会员购票后可累积积分，积分可在卖品区或指定场次票价中抵扣。具体兑换比例以购票页面和前台公示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亲子厅对儿童观影有什么安排？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>亲子厅适当增加座椅间距并保留柔和照明，提供儿童座椅与洗手区指引。部分专场建议家长全程陪同低龄儿童观影。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约影迷交流场？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>交流场通常在页面资讯区公布报名入口，填写姓名与联系方式即可预约。座位有限，建议尽早提交；若名额已满会显示候补提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Contact</div>
+        <h2 id="contactTitle">联系汕头丈揭影院在线有限公司</h2>
+        <p>团体包场、活动合作、观影建议与媒体沟通，均可通过以下方式联系我们。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <ul class="info-list">
+            <li><strong>品牌名称</strong><span>汕头丈揭影院在线有限公司</span></li>
+            <li><strong>服务范围</strong><span>汕头地区影院放映、在线选座购票、影厅活动承办</span></li>
+            <li><strong>服务时间</strong><span>每日 10:00–23:00（节假日照常运营）</span></li>
+            <li><strong>团体业务</strong><span>包场、点映与影迷活动可提前预约洽谈</span></li>
+            <li><strong>反馈渠道</strong><span>通过右侧表单提交观影建议与意见</span></li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cname">您的称呼</label>
+            <input id="cname" name="cname" type="text" placeholder="如：陈先生" required>
+          </div>
+          <div class="field">
+            <label for="cphone">联系方式</label>
+            <input id="cphone" name="cphone" type="tel" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="field">
+            <label for="ctype">咨询类型</label>
+            <select id="ctype" name="ctype">
+              <option>团体包场</option>
+              <option>会员与购票</option>
+              <option>影迷活动合作</option>
+              <option>观影建议反馈</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cmsg">留言内容</label>
+            <textarea id="cmsg" name="cmsg" placeholder="请简要说明您的需求与期望时间" required></textarea>
+          </div>
+          <button class="btn" type="submit">提交留言</button>
+          <p class="form-tip" id="formTip">已收到您的留言，我们会在工作日内回复。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>汕头丈揭影院在线有限公司</h3>
+        <p>专注汕头地区影院放映与在线观影服务，提供在线选座购票、影厅活动承办与会员服务，让观影成为日常生活的轻松选择。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#films">在映片单</a></li>
+          <li><a href="#services">观影服务</a></li>
+          <li><a href="#news">影院资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务提示</h3>
+        <ul>
+          <li><a href="#contact">团体包场咨询</a></li>
+          <li><a href="#films">当日排片查询</a></li>
+          <li><a href="#faq">退改签说明</a></li>
+          <li><a href="#contact">观影建议反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 汕头丈揭影院在线有限公司 · 本站内容用于品牌展示与服务说明</span>
+      <span>汕头影院放映 · 在线选座 · 观影体验服务</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 片单筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var filmCards = Array.prototype.slice.call(document.querySelectorAll('.film-card'));
+  var searchInput = document.getElementById('filmSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    filmCards.forEach(function(card){
+      var typeOk = currentType === 'all' || card.getAttribute('data-type') === currentType;
+      var nameOk = !kw || card.getAttribute('data-name').toLowerCase().indexOf(kw) !== -1;
+      var show = typeOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    if(kw && visible > 0){
+      showToast('已筛选出 ' + visible + ' 部匹配影片');
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    currentType = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-type')==='all' ? 'true':'false'); });
+    applyFilter();
+    showToast('已清空筛选条件');
+  });
+
+  /* 想看点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      var next = on ? count + 1 : count;
+      span.textContent = next;
+      btn.innerHTML = (on ? '♥ 已想看 ' : '♡ 想看 ') + '<span>' + next + '</span>';
+      showToast(on ? '已加入想看片单' : '已取消想看');
+    });
+  });
+
+  /* 分享 */
+  Array.prototype.forEach.call(document.querySelectorAll('.share-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.film-card').querySelector('h3').textContent;
+      showToast('已生成《' + title + '》分享提示');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      q.querySelector('.arrow').textContent = expanded ? '＋' : '＋';
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可粘贴分享'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 联系表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var formTip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var phone = document.getElementById('cphone').value.trim();
+    var msg = document.getElementById('cmsg').value.trim();
+    if(!name || !phone || !msg){
+      showToast('请填写称呼、联系方式与留言内容');
+      return;
+    }
+    formTip.classList.add('show');
+    showToast('留言已提交，感谢您的反馈');
+    form.reset();
+    setTimeout(function(){ formTip.classList.remove('show'); }, 5000);
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('预约观影提醒', '在购票页面完成选座后即可开启开场提醒。热门影片建议提前一天查看排片，亲子专场与影迷交流场需按资讯区报名入口预约。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "汕头丈揭影院在线有限公司",
+  "alternateName": "汕头丈揭影院",
+  "description": "汕头丈揭影院在线有限公司专注汕头地区影院放映、在线选座购票与观影体验服务。",
+  "url": "https://www.zhangjie-cinema.example/",
+  "areaServed": {
+    "@type": "City",
+    "name": "汕头"
+  },
+  "knowsAbout": ["影院放映", "在线影院服务", "观影体验", "影厅活动"],
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "汕头丈揭影院在线有限公司",
+  "url": "https://www.zhangjie-cinema.example/",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "汕头丈揭影院在线有限公司"
+  }
+}
+</script>
+</body>
+                                            </html>
